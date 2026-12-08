@@ -26,6 +26,7 @@ A block means the area between two curly braces `{}`, the variable function and 
 
 ## Lexical Scop
 
+Lexical scope in JavaScript means a variable's accessibility is determined by where it is written in the source code, not where a function is called. Nested functions can look outward to variables in their parent scopes, but outer scopes cannot reach inward into child scopes
 Variables ka scope unki **code me physical position (source code structure)** per decide hota hai, na k runtime execution per.
 
 Agar aap ek function ke andar variable declare karte ho, to woh sirf us function aur uske nested (andar wale) functions ko hi accessible hoga. Bahar ke functions ya global scope use access nahi kar sakte.
